@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { api } from "./api";
+import doctorImage from "./doctor.png";
 
 const SESSION_KEY = "eprescription_session";
 
@@ -95,13 +96,7 @@ const landingVisuals = {
   hero: {
     title: "Connected care experience",
     description: "Live hospital workflows, digital records, and guided treatment access in one visual space.",
-    media: createMedicalVisual(
-      "Connected care",
-      "Digital records and guided prescribing",
-      "#081520",
-      "#0e5062",
-      "#30d5c8"
-    )
+    media: doctorImage
   },
   auth: {
     title: "Portal walkthrough",
@@ -693,8 +688,8 @@ function App() {
               <p className="kicker">Hospital ePrescription Suite</p>
               <h1>Electronic prescription access for doctors and patients in one clear workspace.</h1>
               <p className="lead">
-                Consultations, prescriptions, and care access are organized in a simple digital
-                flow so users can understand where to start and move between each portal easily.
+                Book appointments, manage prescriptions, and download treatment records from a
+                professional, easy-to-use portal designed for modern clinical workflows.
               </p>
               <div className={`notice ${message.type}`}>{message.text}</div>
             </div>
@@ -712,8 +707,8 @@ function App() {
                   className="hero-media"
                 />
                 <div className="media-caption">
-                  <strong>MediFlow Care</strong>
-                  <span>Digital consultations, prescribing, and follow-up access</span>
+                  <strong>eRx Dashboard</strong>
+                  <span>Appointment booking, prescription issuance, and prescription download.</span>
                 </div>
               </div>
             </aside>
